@@ -1,0 +1,8 @@
+org.mule.runtime.module.deployment.internal.DefaultArchiveDeployer: Failed to deploy artifact [int-wi-usbank-batch-inbound]
+org.mule.runtime.deployment.model.api.DeploymentException: Failed to deploy artifact [int-wi-usbank-batch-inbound]
+Caused by: org.mule.runtime.api.exception.MuleRuntimeException: org.mule.runtime.deployment.model.api.DeploymentStartException: Error starting application 'int-wi-usbank-batch-inbound'
+Caused by: org.mule.runtime.deployment.model.api.DeploymentStartException: Error starting application 'int-wi-usbank-batch-inbound'
+Caused by: org.mule.runtime.api.lifecycle.LifecycleException: Failed to invoke lifecycle phase "start" on object: com.mulesoft.mule.runtime.module.batch.internal.engine.DefaultBatchJobInstanceStore@581c34f3
+Caused by: org.mule.runtime.api.serialization.SerializationException: Could not deserialize object
+Caused by: com.esotericsoftware.kryo.KryoException: java.lang.NullPointerException: Cannot invoke "java.util.concurrent.locks.Lock.lock()" because "this.writeLock" is null
+Serialization trace:
